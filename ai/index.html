@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Free Blogger Templates – Responsive, SEO-Friendly Blog Themes</title>
+  <meta name="description" content="Discover free responsive Blogger templates with clean design, fast loading, and SEO-friendly layouts. Explore blog, magazine, portfolio, and personal themes.">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://bloggertemplate.github.io/">
+  <meta name="theme-color" content="#ffffff">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Blogger Templates – Responsive & SEO-Friendly">
+  <meta property="og:description" content="Find clean, responsive Blogger templates for blogs, magazines, portfolios, and more.">
+  <meta property="og:url" content="https://bloggertemplate.github.io/">
+  <meta property="og:site_name" content="Blogger Template">
+  <meta name="twitter:card" content="summary">
+  <style>
+  /* Blogger Template – responsive homepage */
+:root {
+  --ink: #202126;
+  --muted: #70737d;
+  --orange: #f36b21;
+  --orange-dark: #df5714;
+  --cream: #fff8f3;
+  --line: #ececf0;
+  --white: #fff;
+  --radius: 18px;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; color: var(--ink); background: var(--white); font-family: "DM Sans", Arial, sans-serif; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible, summary:focus-visible { outline: 3px solid #ffad7c; outline-offset: 4px; }
+.container { width: min(1160px, calc(100% - 48px)); margin-inline: auto; }
+.skip-link { position: absolute; left: -9999px; top: 8px; z-index: 10; background: white; padding: 10px 14px; }
+.skip-link:focus { left: 8px; }
+.site-header { height: 82px; display: flex; align-items: center; border-bottom: 1px solid #f1f1f3; background: rgba(255,255,255,.94); }
+.nav-wrap, .brand, .main-nav, .hero-actions, .hero-points, .trust-items, .section-heading, .card-meta, .card-actions, .footer-top, .footer-bottom { display: flex; align-items: center; }
+.nav-wrap, .section-heading, .footer-top, .footer-bottom { justify-content: space-between; }
+.brand { gap: 10px; font-size: 20px; font-weight: 800; letter-spacing: -1px; }
+.brand-mark { display: grid; place-items: center; width: 37px; height: 37px; border-radius: 11px; color: white; background: var(--orange); font-size: 22px; font-weight: 800; }
+.brand-accent { color: var(--orange); }
+.main-nav { gap: 34px; font-size: 13px; font-weight: 600; }
+.main-nav a:not(.nav-cta):hover, .text-link:hover { color: var(--orange); }
+.nav-cta { padding: 11px 18px; border-radius: 8px; color: white; background: var(--ink); }
+.hero { overflow: hidden; padding: 86px 0 78px; background: radial-gradient(circle at 82% 48%, #ffeadc 0, #fff8f3 30%, #fff 66%); }
+.hero-grid { display: grid; grid-template-columns: 1.02fr .98fr; gap: 60px; align-items: center; }
+.eyebrow { margin: 0 0 14px; color: var(--orange-dark); font-size: 11px; font-weight: 800; letter-spacing: 2px; }
+.eyebrow-dot { display: inline-block; width: 7px; height: 7px; margin-right: 7px; border-radius: 50%; background: var(--orange); }
+h1, h2, h3, p { margin-top: 0; }
+h1 { max-width: 610px; margin-bottom: 20px; font-size: clamp(42px, 5vw, 64px); line-height: 1.08; letter-spacing: -3px; }
+h1 span { color: var(--orange); }
+.hero-text { max-width: 520px; margin-bottom: 28px; color: var(--muted); font-size: 16px; }
+.hero-actions { flex-wrap: wrap; gap: 12px; }
+.button { display: inline-flex; align-items: center; gap: 14px; padding: 14px 20px; border-radius: 9px; font-size: 13px; font-weight: 700; transition: transform .2s, background .2s; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: white; background: var(--orange); box-shadow: 0 9px 22px #f36b2130; }
+.button-primary:hover { background: var(--orange-dark); }
+.button-light { background: white; border: 1px solid var(--line); }
+.hero-points { flex-wrap: wrap; gap: 18px; margin-top: 28px; color: #666a73; font-size: 11px; font-weight: 600; }
+.hero-points span:first-letter { color: var(--orange); }
+.hero-art { position: relative; min-height: 350px; display: grid; place-items: center; }
+.browser-card { width: min(100%, 490px); padding: 10px; border: 1px solid #ffffff; border-radius: 16px; background: white; box-shadow: 0 28px 80px #4b2b1d20; transform: rotate(2deg); }
+.browser-top { display: flex; align-items: center; gap: 5px; height: 30px; padding: 0 8px; color: #a3a3aa; font-size: 8px; }
+.browser-top i { width: 6px; height: 6px; border-radius: 50%; background: #ffb79b; }
+.browser-top i:nth-child(2) { background: #ffd58e; }.browser-top i:nth-child(3) { background: #a9d9b4; }
+.browser-top span { margin-left: 12px; }
+.preview-content { min-height: 260px; padding: 22px; border-radius: 9px; background: #faf8f6; }
+.preview-nav { display: flex; justify-content: space-between; padding-bottom: 16px; border-bottom: 1px solid #eae5e1; font-size: 8px; }
+.preview-nav b { color: var(--orange); font-size: 11px; }
+.preview-nav span { color: #888; }
+.preview-feature { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+.preview-lines { display: flex; flex-direction: column; justify-content: center; gap: 9px; }
+.preview-lines b { width: 90%; height: 9px; border-radius: 8px; background: #d9d5d1; }
+.preview-lines b:first-child { width: 70%; height: 15px; background: #363238; }
+.preview-lines b:nth-child(3) { width: 55%; }
+.preview-lines small { color: var(--orange); font-size: 7px; font-weight: 800; letter-spacing: 1px; }
+.preview-image { min-height: 115px; border-radius: 6px; background: linear-gradient(135deg,#ffb28c,#f36b21 55%,#563c38); }
+.preview-cards { display: grid; grid-template-columns: repeat(3,1fr); gap: 9px; margin-top: 15px; }
+.preview-cards i { height: 48px; border-radius: 5px; background: linear-gradient(145deg,#e9d8cc,#c7b1a2); }
+.preview-cards i:nth-child(2) { background: linear-gradient(145deg,#d6dce0,#8997a2); }
+.preview-cards i:nth-child(3) { background: linear-gradient(145deg,#e9d5a9,#b58c5c); }
+.floating-tag { position: absolute; padding: 10px 15px; border: 1px solid #fff; border-radius: 9px; background: white; box-shadow: 0 10px 30px #39251b16; color: #444; font-size: 11px; font-weight: 700; }
+.tag-top { top: 22px; right: -5px; }.tag-bottom { bottom: 20px; left: -10px; }
+.trust-strip { border-block: 1px solid var(--line); }
+.trust-items { justify-content: space-between; gap: 18px; min-height: 76px; color: #686b73; font-size: 12px; font-weight: 600; }
+.trust-items b { margin-right: 8px; color: var(--orange); }
+.section { padding: 88px 0; }
+.section-heading { align-items: end; margin-bottom: 32px; }
+h2 { margin-bottom: 10px; font-size: clamp(29px, 3.3vw, 40px); line-height: 1.2; letter-spacing: -1.5px; }
+.section-desc { margin-bottom: 0; color: var(--muted); font-size: 14px; }
+.text-link { color: var(--orange-dark); font-size: 12px; font-weight: 800; }
+.text-link span { margin-left: 5px; }
+.template-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 22px; }
+.template-card { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: white; transition: transform .2s, box-shadow .2s; }
+.template-card:hover { transform: translateY(-5px); box-shadow: 0 18px 40px #29292910; }
+.template-thumb { position: relative; display: block; height: 205px; overflow: hidden; padding: 20px; background: #f4e9e1; }
+.thumb-two { background: #e9edf0; }.thumb-three { background: #f0e9df; }
+.thumb-label { position: relative; z-index: 1; color: #333; font-size: 9px; font-weight: 800; letter-spacing: 2px; }
+.mock-title { width: 56%; height: 13px; margin-top: 30px; border-radius: 8px; background: #37343a; box-shadow: 0 20px 0 -2px #77747a, 0 39px 0 -3px #aaa6a6; }
+.mock-layout { position: absolute; right: 20px; bottom: 18px; left: 20px; display: grid; grid-template-columns: 1.4fr 1fr; gap: 10px; height: 75px; }
+.mock-layout i { border-radius: 5px; background: linear-gradient(135deg,#f6a16e,#c95732); }
+.mock-layout i:nth-child(2) { background: linear-gradient(135deg,#d1b9a6,#927b70); }
+.thumb-two .mock-layout i:first-child { background: linear-gradient(135deg,#667d8e,#263b4a); }
+.thumb-three .mock-layout i:first-child { background: linear-gradient(135deg,#d9bd8c,#876b4b); }
+.template-info { padding: 20px; }
+.card-meta { justify-content: space-between; color: #8a8b91; font-size: 9px; font-weight: 800; letter-spacing: 1px; }
+.free-label { padding: 4px 7px; border-radius: 4px; color: #32845b; background: #eaf7ef; }
+.template-info h3 { margin: 10px 0 6px; font-size: 19px; letter-spacing: -.5px; }
+.template-info p { min-height: 46px; margin-bottom: 16px; color: var(--muted); font-size: 12px; }
+.card-actions { justify-content: space-between; padding-top: 13px; border-top: 1px solid var(--line); font-size: 11px; font-weight: 700; }
+.card-actions a:first-child { color: var(--orange-dark); }
+.content-note { margin: 18px 0 0; color: #8a8b91; font-size: 11px; }
+.category-section { padding: 78px 0 88px; background: #faf9f8; }
+.category-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 14px; margin-top: 30px; }
+.category-grid a { display: flex; flex-direction: column; align-items: flex-start; padding: 22px; border: 1px solid var(--line); border-radius: 13px; background: white; transition: border .2s, transform .2s; }
+.category-grid a:hover { transform: translateY(-3px); border-color: #f4b18e; }
+.category-icon { display: grid; place-items: center; width: 38px; height: 38px; margin-bottom: 15px; border-radius: 10px; color: var(--orange); background: #fff0e7; font-size: 20px; }
+.category-grid b { font-size: 13px; }.category-grid small { margin-top: 3px; color: var(--muted); font-size: 11px; }
+.about-section { padding-block: 82px; }
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+.about-grid h2 { max-width: 430px; }
+.about-text { margin-bottom: 18px; color: var(--muted); font-size: 14px; }
+.faq-section { padding: 78px 0; background: var(--cream); }
+.faq-wrap { display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; }
+.faq-list details { padding: 17px 0; border-bottom: 1px solid #eadfd8; }
+.faq-list summary { cursor: pointer; font-size: 14px; font-weight: 700; }
+.faq-list details p { margin: 12px 0 0; color: var(--muted); font-size: 13px; }
+.site-footer { padding: 35px 0 20px; color: #d8d8dc; background: #202126; }
+.brand-footer { color: white; }.footer-top { padding-bottom: 28px; border-bottom: 1px solid #ffffff1c; }
+.footer-top p { margin: 0; color: #a8a8af; font-size: 12px; }
+.footer-top nav { display: flex; gap: 22px; font-size: 11px; }
+.footer-top nav a:hover { color: white; }
+.footer-bottom { padding-top: 18px; color: #92939b; font-size: 10px; }
+@media (max-width: 900px) {
+  .hero-grid { gap: 25px; }.main-nav { gap: 17px; }.trust-items { flex-wrap: wrap; justify-content: center; padding-block: 18px; }
+  .faq-wrap { gap: 35px; }.about-grid { gap: 35px; }
+}
+@media (max-width: 680px) {
+  .container { width: min(100% - 34px, 520px); }
+  .site-header { height: auto; min-height: 70px; }.nav-wrap { flex-wrap: wrap; gap: 12px; padding-block: 14px; }
+  .brand { font-size: 18px; }.main-nav { width: 100%; justify-content: space-between; gap: 8px; font-size: 11px; }.nav-cta { padding: 8px 10px; }
+  .hero { padding: 60px 0 48px; }.hero-grid { grid-template-columns: 1fr; gap: 30px; }
+  h1 { font-size: 43px; letter-spacing: -2px; }.hero-art { min-height: 280px; }.browser-card { width: 92%; }.preview-content { min-height: 220px; }
+  .tag-top { right: 0; }.tag-bottom { left: 0; }
+  .trust-items { justify-content: flex-start; gap: 10px 20px; font-size: 10px; }
+  .section, .category-section, .faq-section { padding: 60px 0; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 16px; }
+  .template-grid { grid-template-columns: 1fr; }.template-thumb { height: 220px; }
+  .category-grid { grid-template-columns: repeat(2,1fr); gap: 10px; }.category-grid a { padding: 16px; }
+  .about-grid, .faq-wrap { grid-template-columns: 1fr; gap: 18px; }
+  .footer-top { align-items: flex-start; flex-direction: column; gap: 15px; }.footer-top nav { gap: 18px; }
+  .footer-bottom { align-items: flex-start; flex-direction: column; gap: 5px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+</style>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Blogger Template",
+    "url": "https://bloggertemplate.github.io/",
+    "description": "Free responsive and SEO-friendly Blogger templates.",
+    "inLanguage": "en"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="/" aria-label="Blogger Template home">
+        <span class="brand-mark">B</span>
+        <span>blogger<span class="brand-accent">template</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#templates">Templates</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#templates">Explore Themes</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Make your blog stand out</p>
+          <h1>Beautiful <span>Blogger Templates</span> for Every Story</h1>
+          <p class="hero-text">Discover clean, responsive, and SEO-friendly Blogger themes designed to help your content look great on every device.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#templates">Browse Templates <span aria-hidden="true">→</span></a>
+            <a class="button button-light" href="#about">Why choose us?</a>
+          </div>
+          <div class="hero-points">
+            <span>✓ Mobile responsive</span>
+            <span>✓ Clean layouts</span>
+            <span>✓ Easy to customize</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Abstract preview of a modern blog layout" role="img">
+          <div class="browser-card">
+            <div class="browser-top"><i></i><i></i><i></i><span>yourblog.blogspot.com</span></div>
+            <div class="preview-content">
+              <div class="preview-nav"><b>YOUR BLOG</b><span>HOME　 ABOUT　 CONTACT</span></div>
+              <div class="preview-feature">
+                <div class="preview-lines"><b></b><b></b><b></b><small>FEATURED STORY</small></div>
+                <div class="preview-image"></div>
+              </div>
+              <div class="preview-cards"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+          <div class="floating-tag tag-top">SEO friendly</div>
+          <div class="floating-tag tag-bottom">100% responsive</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Template features">
+      <div class="container trust-items">
+        <span><b>01</b> Responsive design</span>
+        <span><b>02</b> Lightweight layouts</span>
+        <span><b>03</b> Customizable themes</span>
+        <span><b>04</b> Blogger ready</span>
+      </div>
+    </section>
+
+    <section class="section" id="templates">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OUR COLLECTION</p>
+            <h2>Explore Blogger Templates</h2>
+            <p class="section-desc">Find a design that fits your niche, audience, and publishing style.</p>
+          </div>
+          <a class="text-link" href="#categories">View categories <span aria-hidden="true">→</span></a>
+        </div>
+
+        <div class="template-grid">
+          <article class="template-card">
+            <a class="template-thumb thumb-one" href="#" aria-label="Preview Minimal Blog template">
+              <span class="thumb-label">BLOG</span><div class="mock-title"></div><div class="mock-layout"><i></i><i></i></div>
+            </a>
+            <div class="template-info">
+              <div class="card-meta"><span>PERSONAL BLOG</span><span class="free-label">FREE</span></div>
+              <h3><a href="#">Minimal Blog</a></h3>
+              <p>A simple, readable layout for personal stories and everyday blogging.</p>
+              <div class="card-actions"><a href="#">Live Preview ↗</a><a href="#">Details</a></div>
+            </div>
+          </article>
+
+          <article class="template-card">
+            <a class="template-thumb thumb-two" href="#" aria-label="Preview News Grid template">
+              <span class="thumb-label">DAILY NEWS</span><div class="mock-title"></div><div class="mock-layout"><i></i><i></i></div>
+            </a>
+            <div class="template-info">
+              <div class="card-meta"><span>MAGAZINE</span><span class="free-label">FREE</span></div>
+              <h3><a href="#">News Grid</a></h3>
+              <p>A content-focused magazine style for news, trends, and editorial sites.</p>
+              <div class="card-actions"><a href="#">Live Preview ↗</a><a href="#">Details</a></div>
+            </div>
+          </article>
+
+          <article class="template-card">
+            <a class="template-thumb thumb-three" href="#" aria-label="Preview Creative Portfolio template">
+              <span class="thumb-label">CREATIVE SPACE</span><div class="mock-title"></div><div class="mock-layout"><i></i><i></i></div>
+            </a>
+            <div class="template-info">
+              <div class="card-meta"><span>PORTFOLIO</span><span class="free-label">FREE</span></div>
+              <h3><a href="#">Creative Portfolio</a></h3>
+              <p>A polished theme to showcase projects, photography, and creative work.</p>
+              <div class="card-actions"><a href="#">Live Preview ↗</a><a href="#">Details</a></div>
+            </div>
+          </article>
+        </div>
+        <p class="content-note">Demo cards are placeholders. Replace their titles, descriptions, preview links, and download links with your actual Blogger themes before publishing.</p>
+      </div>
+    </section>
+
+    <section class="category-section" id="categories">
+      <div class="container">
+        <p class="eyebrow">FIND YOUR STYLE</p>
+        <h2>Browse by Category</h2>
+        <div class="category-grid">
+          <a href="#templates"><span class="category-icon">✎</span><b>Personal Blog</b><small>Stories & lifestyle</small></a>
+          <a href="#templates"><span class="category-icon">▤</span><b>Magazine</b><small>News & editorial</small></a>
+          <a href="#templates"><span class="category-icon">◇</span><b>Portfolio</b><small>Creative projects</small></a>
+          <a href="#templates"><span class="category-icon">▦</span><b>Business</b><small>Professional websites</small></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="eyebrow">WHY BLOGGER TEMPLATE</p>
+          <h2>A better starting point for your next blog.</h2>
+        </div>
+        <div>
+          <p class="about-text">The right theme makes your content easier to read and your website easier to navigate. Choose a layout that supports your topic, works across screen sizes, and gives visitors a clear path to explore your posts.</p>
+          <a class="text-link" href="#templates">Find your template <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container faq-wrap">
+        <div><p class="eyebrow">NEED TO KNOW</p><h2>Frequently Asked Questions</h2></div>
+        <div class="faq-list">
+          <details><summary>What is a Blogger template?</summary><p>A Blogger template controls the design and layout of a blog hosted on Blogger. It defines elements such as the header, navigation, post area, sidebar, and footer.</p></details>
+          <details><summary>Are these templates mobile-friendly?</summary><p>Choose templates marked responsive and test each theme on phones, tablets, and desktop screens before using it on your website.</p></details>
+          <details><summary>How do I install a Blogger template?</summary><p>In Blogger, back up your current theme first. Then open Theme, use the restore or upload option when available, and upload the template XML file. Check the theme documentation for specific instructions.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <a class="brand brand-footer" href="/"><span class="brand-mark">B</span><span>blogger<span class="brand-accent">template</span></span></a>
+      <p>Simple themes. Better blogging.</p>
+      <nav aria-label="Footer navigation"><a href="#templates">Templates</a><a href="#about">About</a><a href="mailto:hello@example.com">Contact</a></nav>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Blogger Template. All rights reserved.</span><span>Built for better blogging.</span></div>
+  </footer>
+</body>
+</html>
